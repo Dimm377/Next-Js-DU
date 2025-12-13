@@ -39,3 +39,98 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+/src/generated/prisma
+
+# Prisma
+prisma/migrations/
+prisma/schema.db
+prisma/seed.ts
+
+# Runtime data
+.fusebox/
+.dynamodb/
+.now/
+
+# Database
+*.db
+*.db-journal
+
+# Logs
+logs
+*.log
+
+# OS generated files
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Debug
+debug.log
+*.swp
+
+# Local configuration files
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/*
+*.iml
+*.iws
+.vs/
+*.settings/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Secrets
+secrets/
+*.key
+*.pem
+*.crt
+*.cert
+
+# Node process
+node-ipc/
+.node-spawn-wrap-*
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# nyc test coverage
+.nyc_output
+
+# Docker
+.docker/
+
+# Lock files except for package managers that require them
+*.lock
+
+# Compiled JavaScript
+dist/
+lib/
+es/
+esm/
+umd/
+
+# Prisma generated files
+prisma/migration.sql
+
+# PostgreSQL-specific ignores
+*.pidb
+*.sln
+*.SUO
+
+# Miscellaneous
+*.orig
+MERGE_MSG
